@@ -1,5 +1,5 @@
 ---
-pagetitle: "SAM AVRAMOV BUILDS TOOL TO FIX GIT MERGE CONFLICTS"
+pagetitle: "UW–MADISON STUDENT WINS CODERABBIT AWARD AT CAL HACKS"
 lang: en
 format:
   html:
@@ -21,31 +21,27 @@ format:
 **FOR IMMEDIATE RELEASE**
 
 ::: {.masthead custom-style="Masthead"}
-**Media contact:** Sam Avramov\
+**Media contact: Sam Avramov, student at the University of Wisconsin–Madison**\
 [savramov@wisc.edu](mailto:savramov@wisc.edu)
 :::
 
 ::: {.pr-title custom-style="Title"}
-SAM AVRAMOV BUILDS TOOL TO FIX GIT MERGE CONFLICTS
+UW–MADISON STUDENT WINS CODERABBIT AWARD AT CAL HACKS
 :::
 
 ::: {.pr-subtitle custom-style="Subtitle"}
-Merj won Best Use of CodeRabbit AI at Cal Hacks 12.0.
+Merj, a tool that helps developers fix Git merge conflicts, wins Best Use of CodeRabbit AI at Cal Hacks 12.0.
 :::
 
-**SAN FRANCISCO, Calif. — November 23, 2026 —** University of Wisconsin–Madison student Sam Avramov built Merj, a tool that uses AI to suggest fixes when Git cannot combine two sets of code changes. The project won the [Best Use of CodeRabbit AI award](https://devpost.com/software/merj) at Cal Hacks 12.0, a student hackathon held in San Francisco in October 2025.
+**MADISON, WI — November 23, 2026 — Sam Avramov, a student at the University of Wisconsin–Madison, helped build Merj at Cal Hacks 12.0 in San Francisco. The project won the Best Use of CodeRabbit AI award in October 2025.**
 
-A merge conflict can happen when two people change the same part of a file. Git stops and asks a developer to decide what to keep. For example, one person might fix a bug in a function while another adds a feature to that same function. The developer fixing the conflict has to read both versions and figure out how to keep the bug fix and the new feature. That can take time, especially when the developer is seeing one of the changes for the first time.
+Merj solves a common problem for developers. When two people edit the same part of a file, Git can get stuck trying to combine their changes. This is called a merge conflict. For example, one person might fix a bug while another adds a feature in the same spot. Someone then has to read both versions and figure out how to keep both changes.
 
-Merj fits into a command developers already know. They type `merj pull` in their terminal to bring in the latest changes. If Git can combine the changes, the command works like a regular `git pull`. If Git finds a conflict, Merj compares each version of the code with the last version they had in common. This helps the tool see what changed on each side.
+This is where Merj comes in. Instead of typing `git pull`, developers type `merj pull`. If there’s no conflict, Git updates the files as usual. If there is one, Merj uses CodeRabbit to explain what changed on each side. Claude uses those explanations and the surrounding code to suggest a fix the developer can review.
 
-Merj then looks for related code in the project and uses CodeRabbit to explain what each change was meant to do. Claude uses those explanations and the code to suggest a fix. The developer can review the suggestion and check whether it keeps the important parts of both changes before moving on.
+CodeRabbit describes its own merge conflict tool in a demo video. Its tool “understands both branches, the code, the history, and what each change is trying to accomplish.” Merj uses a similar idea to help developers see what both edits were meant to do. [CodeRabbit demo](https://www.linkedin.com/feed/update/urn:li:activity:7455646339465375745/)
 
-One challenge during the hackathon was getting Git, CodeRabbit, and Claude to work together in a single command. Another was getting Claude to return its suggested fix in a form the tool could use. That meant changing how Merj asked for a fix and what information it sent with each request.
-
-In a [video about CodeRabbit’s own merge conflict tool](https://www.linkedin.com/feed/update/urn:li:activity:7455646339465375745/), the company describes how its tool “understands both branches, the code, the history, and what each change is trying to accomplish.” Merj uses that same idea when it asks CodeRabbit to summarize the changes on each branch.
-
-Possible next steps include making the command faster and testing it on larger projects. Another idea is to notify developers when someone uploads new code and let them bring in the update with one click. Visit the [Merj website](https://yourmerj.vercel.app/) to learn more or [watch the hackathon demo on Devpost](https://devpost.com/software/merj).
+For the future of Merj, Avramov wants to make the tool faster and see how it works on bigger projects. One idea is to let developers know when someone pushes new code and give them a way to pull it in with one click. For now, readers can [visit the Merj website](https://yourmerj.vercel.app/) or [watch the hackathon demo](https://devpost.com/software/merj).
 
 ::: {.end-mark custom-style="End Mark"}
 \#\#\#
@@ -53,4 +49,5 @@ Possible next steps include making the command faster and testing it on larger p
 
 # About Merj {.unnumbered}
 
-Merj is a student hackathon project for developers who use Git. It suggests ways to resolve merge conflicts from the same terminal developers use to update their code.
+Merj is a student hackathon project that helps developers fix merge conflicts from their terminal. It was built at Cal Hacks 12.0 in San Francisco.
+
